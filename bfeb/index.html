@@ -1,89 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Brain for Every Business (SparkSol AI OS) — Edge-Native Autonomous Operations</title>
-  <meta name="description" content="Brain for Every Business is SparkSol's edge-native autonomous operational SaaS platform running deterministic finite-state workflows on Cloudflare Workers, Pages, D1, and R2.">
-  <link rel="canonical" href="https://sparksolai.com/bfeb/">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brain for Every Business — the operating layer that closes its own loops | SparkSol</title>
+<meta name="description" content="Brain for Every Business is SparkSol's operations product: sales, purchase, stock and cash modelled as closed state graphs on an edge-native runtime, each record checked against an independent second feed.">
+<link rel="canonical" href="https://sparksolai.com/bfeb/">
+<meta name="theme-color" content="#0A0B0D">
+<meta property="og:title" content="Brain for Every Business — the operating layer that closes its own loops | SparkSol">
+<meta property="og:description" content="Brain for Every Business is SparkSol's operations product: sales, purchase, stock and cash modelled as closed state graphs on an edge-native runtime, each record checked against an independent second feed.">
+<meta property="og:url" content="https://sparksolai.com/bfeb/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-  <header>
-    <div class="wrap nav">
-      <a class="brand" href="/"><span class="brand-mark">S</span><span>SparkSol</span></a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="/">Overview</a>
-        <a class="active" href="/bfeb/">AI OS</a>
-        <a href="/callwise/">CallWise</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="SparkSol home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="3" y="3" width="58" height="58" rx="14" fill="none" stroke="#3A3F48" stroke-width="2.5"/><path d="M43 20H28a7 7 0 0 0 0 14h8a7 7 0 0 1 0 14H21" fill="none" stroke="#F2F0EA" stroke-width="5" stroke-linecap="round"/><circle cx="43" cy="20" r="5.5" fill="#FF6B1A"/></svg><span>SparkSol</span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <nav class="nav-links" id="nav-links" aria-label="Primary">
+      <a href="/#platform">Platform</a>
+      <a href="/bfeb/">Brain for Every Business</a>
+      <a href="/callwise/">CallWise</a>
+      <a href="/camsense/">CAMSense</a>
+      <a href="/#family">Family</a>
+      <a class="nav-cta" href="mailto:nihaf@sparksolai.com">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="hero phero">
+  <div class="wrap">
+    <div>
+      <div class="crumb"><a href="/">SparkSol</a> / Brain for Every Business</div>
+      <h1>The operating layer that <em>closes its own loops</em>.</h1>
+      <p class="lede">Brain for Every Business turns daily sales, purchase, stock and cash into closed state graphs. A record must pass an enumerated schema before it exists, and every record is checked against an independent second feed.</p>
+      <div class="actions">
+        <a class="btn btn-spark" href="https://brainforeverybusiness.com" rel="noopener">Visit brainforeverybusiness.com</a>
+        <a class="btn btn-ghost" href="mailto:nihaf@sparksolai.com">Talk to us</a>
+      </div>
+    </div>
+    <figure class="fig"><svg viewBox="0 0 300 196" role="img" aria-label="Illustration: an operation moving around a closed loop of states"><circle cx="150" cy="98" r="62" fill="none" stroke="#2a2f37" stroke-width="1.5"/><g fill="#0A0B0D" stroke="#4a505b" stroke-width="1.5"><circle cx="150" cy="36" r="6"/><circle cx="204" cy="67" r="6"/><circle cx="204" cy="129" r="6"/><circle cx="150" cy="160" r="6"/><circle cx="96" cy="129" r="6"/><circle cx="96" cy="67" r="6"/></g><g class="orbit"><circle cx="150" cy="36" r="11" fill="#FF6B1A" opacity=".2"/><circle cx="150" cy="36" r="5" fill="#FF6B1A"/></g><rect x="118" y="82" width="64" height="32" rx="9" fill="#14171c" stroke="#2a2f37"/><text x="150" y="103" text-anchor="middle" font-family="Geist Mono, ui-monospace, monospace" font-size="12" fill="#F2F0EA">verified</text></svg></figure>
+  </div>
+</div>
+<section>
+  <div class="wrap">
+    <div class="rv"><div class="kicker">How it works</div><h2>Three steps, the same for every operation.</h2></div>
+    <div class="steps"><div class="step rv"><h3>Model the operation as states</h3><p>A purchase receipt, a stock transfer, a shift settlement and a payout are each drawn as a finite set of states and the moves allowed between them.</p></div><div class="step rv"><h3>Gate every action</h3><p>Before anything executes it must match an allowed move. An entry that is not in the space is refused at the door, for an agent and for a person alike.</p></div><div class="step rv"><h3>Witness, then escalate</h3><p>Each record is compared with a second feed that fails differently, such as a settlement file or a camera count. Only a real variance reaches the owner.</p></div></div>
+  </div>
+</section>
+<section class="dark">
+  <div class="wrap">
+    <div class="rv"><div class="kicker">The closed space</div><h2>Moves that exist, and one that does not.</h2><p class="lead">A small part of the space for a single outlet. The struck-through move is not rejected by a rule that someone remembered to write. It simply is not there.</p></div>
+    <div class="states rv"><code>purchase.received</code><code>stock.transferred</code><code>shift.settled</code><code>payout.verified</code><code>variance.raised</code><code class="no">stock.released without payment</code></div>
+  </div>
+</section>
+<section>
+  <div class="wrap two">
+    <div class="rv"><div class="kicker">Engineering</div><h2>Edge-native, isolated per tenant.</h2>
+      <div class="cta-row"><a class="btn btn-dark" href="/#platform">See the shared core</a><a class="btn btn-line" href="/#family">All products</a></div>
+    </div>
+    <div class="prose rv"><h3>Runtime</h3><p>Cloudflare Workers and Pages for execution, D1 for each tenant's store, Durable Objects for coordination, Queues for reconciliation and R2 for proof storage.</p><h3>One schema with voice and vision</h3><p>CallWise calls and CAMSense events arrive as the same kind of event as a sale, so a phone booking and a counter order pass the same gate.</p><h3>Who it is for</h3><p>Multi-outlet physical businesses and growing companies that run on daily cash, stock and people.</p></div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="/"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="3" y="3" width="58" height="58" rx="14" fill="none" stroke="#3A3F48" stroke-width="2.5"/><path d="M43 20H28a7 7 0 0 0 0 14h8a7 7 0 0 1 0 14H21" fill="none" stroke="#F2F0EA" stroke-width="5" stroke-linecap="round"/><circle cx="43" cy="20" r="5.5" fill="#FF6B1A"/></svg><span>SparkSol</span></a>
+      <nav aria-label="Footer">
+        <a href="/bfeb/">Brain for Every Business</a>
+        <a href="/callwise/">CallWise / Rabta</a>
         <a href="/camsense/">CAMSense</a>
-        <a class="nav-cta" href="mailto:nihaf@sparksolai.com">Contact</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
       </nav>
     </div>
-  </header>
-
-  <main>
-    <div class="wrap hero">
-      <div class="crumb"><a href="/">SparkSol</a> / Brain for Every Business</div>
-      <div class="eyebrow">Edge-Native Autonomous Operating System</div>
-      <h1>Brain for Every Business: Deterministic Operations at the Edge.</h1>
-      <p class="hero-sub">
-        Brain for Every Business (BFEB) is SparkSol's flagship multi-tenant operational AI platform. It replaces manual spreadsheets and brittle chat prompts with closed-space state graphs across sales, procurement, inventory, and cash reconciliation.
-      </p>
-      <div class="actions">
-        <a class="btn btn-primary" href="https://brainforeverybusiness.com" target="_blank" rel="noopener">Open Platform Domain</a>
-        <a class="btn btn-secondary" href="/">Back to SparkSol Suite</a>
-      </div>
+    <div class="legal">
+      <span>© 2026 SPARKSOL HOSPITALITY PRIVATE LIMITED · <span class="mono">CIN U70200KA2019PTC122300</span> · Bengaluru, Karnataka, India</span>
+      <a href="mailto:nihaf@sparksolai.com">nihaf@sparksolai.com</a>
     </div>
-
-    <section>
-      <div class="wrap">
-        <div class="sec-kicker">Technical Architecture</div>
-        <h2 class="sec-title">Engineered natively on serverless edge compute with tenant-level isolation.</h2>
-        <div class="grid-2">
-          <div class="card">
-            <div>
-              <span class="tag">Control Plane</span>
-              <h3>Closed-Space State Graphs</h3>
-              <p>Every operational action—purchase receipt, inventory transfer, cash shift settlement, or payout verification—validates against strict enumerated schemas so invalid transactions cannot execute.</p>
-            </div>
-          </div>
-          <div class="card">
-            <div>
-              <span class="tag">Edge Infrastructure</span>
-              <h3>Cloudflare Workers, D1 &amp; R2</h3>
-              <p>Sub-50ms edge routing paired with isolated D1 SQLite tenant stores, Durable Object coordination locks, Queues for async reconciliation, and R2 immutable proof storage.</p>
-            </div>
-          </div>
-          <div class="card">
-            <div>
-              <span class="tag">Cross-Feed Witnesses</span>
-              <h3>Automated Variance Detection</h3>
-              <p>Operational records cross-check against independent POS, UPI settlement, and physical telemetry witnesses, surfacing only verified exceptions requiring owner intervention.</p>
-            </div>
-          </div>
-          <div class="card">
-            <div>
-              <span class="tag">Modular Extensions</span>
-              <h3>Voice &amp; Vision Native</h3>
-              <p>Connects directly into CallWise / Rabta for automated telephony workflows and CAMSense for edge computer-vision operational telemetry under one unified data schema.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap">
-      <div class="foot-legal" style="margin-top:0;">
-        <span>&copy; 2026 SPARKSOL HOSPITALITY PRIVATE LIMITED · CIN: U70200KA2019PTC122300 · Bengaluru, India</span>
-        <span><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="mailto:nihaf@sparksolai.com">nihaf@sparksolai.com</a></span>
-      </div>
-    </div>
-  </footer>
+  </div>
+</footer>
+<script src="/app.js" defer></script>
 </body>
 </html>
