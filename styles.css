@@ -342,6 +342,79 @@ section { padding: 72px 0; border-top: 1px solid var(--line); }
 
 .eco-row strong { color: var(--ink); }
 
+/* Modular Suite Directory */
+.suite-wrap {
+  margin-top: 28px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 28px;
+}
+
+.suite-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding-bottom: 18px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.suite-head h3 {
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.suite-head span {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.suite-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.suite-col h4 {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+
+.suite-list {
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.suite-list li {
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: var(--ink-soft);
+}
+
+.suite-list li a {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.suite-list li a:hover { color: var(--accent); }
+
+.suite-list li span {
+  display: block;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+
 /* Stack list */
 .stack-grid {
   display: grid;
@@ -465,7 +538,7 @@ footer {
 
 /* Responsive */
 @media (max-width: 900px) {
-  .metrics, .stack-grid { grid-template-columns: repeat(2, 1fr); }
+  .metrics, .stack-grid, .suite-grid { grid-template-columns: repeat(2, 1fr); }
   .arch-grid, .grid-2, .company-box { grid-template-columns: 1fr; }
   .fact-list { border-left: none; border-top: 1px solid #374151; padding-left: 0; padding-top: 20px; }
 }
@@ -474,6 +547,6 @@ footer {
   .nav-links a:not(.nav-cta) { display: none; }
   .hero { padding: 52px 0 40px; }
   section { padding: 48px 0; }
-  .metrics, .stack-grid { grid-template-columns: 1fr; }
-  .arch-card, .card, .company-box { padding: 22px; }
+  .metrics, .stack-grid, .suite-grid { grid-template-columns: 1fr; }
+  .arch-card, .card, .company-box, .suite-wrap { padding: 22px; }
 }
