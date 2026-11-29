@@ -1,108 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CAMSense — Edge Computer Vision &amp; Operational Telemetry | SparkSol</title>
-  <meta name="description" content="CAMSense is SparkSol's edge computer vision platform leveraging quantized vision models, NVIDIA CUDA, TensorRT, DeepStream, and Triton Inference Server for physical-operations intelligence.">
-  <link rel="canonical" href="https://sparksolai.com/camsense/">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../styles.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAMSense — cameras that report events, not footage | SparkSol</title>
+<meta name="description" content="CAMSense is SparkSol's edge computer-vision product. It turns existing camera streams into structured operational events such as queue length, station readiness and throughput, while raw video stays on site.">
+<link rel="canonical" href="https://sparksolai.com/camsense/">
+<meta name="theme-color" content="#0A0B0D">
+<meta property="og:title" content="CAMSense — cameras that report events, not footage | SparkSol">
+<meta property="og:description" content="CAMSense is SparkSol's edge computer-vision product. It turns existing camera streams into structured operational events such as queue length, station readiness and throughput, while raw video stays on site.">
+<meta property="og:url" content="https://sparksolai.com/camsense/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-  <header>
-    <div class="wrap nav">
-      <a class="brand" href="/"><span class="brand-mark">S</span><span>SparkSol</span></a>
-      <nav class="nav-links" aria-label="Primary">
-        <a href="/">Overview</a>
-        <a href="/bfeb/">AI OS</a>
-        <a href="/callwise/">CallWise</a>
-        <a class="active" href="/camsense/">CAMSense</a>
-        <a class="nav-cta" href="mailto:nihaf@sparksolai.com">Contact</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/" aria-label="SparkSol home"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="3" y="3" width="58" height="58" rx="14" fill="none" stroke="#3A3F48" stroke-width="2.5"/><path d="M43 20H28a7 7 0 0 0 0 14h8a7 7 0 0 1 0 14H21" fill="none" stroke="#F2F0EA" stroke-width="5" stroke-linecap="round"/><circle cx="43" cy="20" r="5.5" fill="#FF6B1A"/></svg><span>SparkSol</span></a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <nav class="nav-links" id="nav-links" aria-label="Primary">
+      <a href="/#platform">Platform</a>
+      <a href="/bfeb/">Brain for Every Business</a>
+      <a href="/callwise/">CallWise</a>
+      <a href="/camsense/">CAMSense</a>
+      <a href="/#family">Family</a>
+      <a class="nav-cta" href="mailto:nihaf@sparksolai.com">Contact</a>
+    </nav>
+  </div>
+</header>
+<main>
+<div class="hero phero">
+  <div class="wrap">
+    <div>
+      <div class="crumb"><a href="/">SparkSol</a> / CAMSense</div>
+      <h1>Cameras that report <em>events</em>, not footage.</h1>
+      <p class="lede">CAMSense turns existing IP camera streams into structured operational events: queue length, station readiness, throughput and anomalies. Inference runs at the edge, so raw video stays on site and only events leave the building.</p>
+      <div class="actions">
+        <a class="btn btn-spark" href="https://camsense.app" rel="noopener">Visit camsense.app</a>
+        <a class="btn btn-ghost" href="mailto:nihaf@sparksolai.com">Talk to us</a>
+      </div>
+    </div>
+    <figure class="fig"><svg viewBox="0 0 300 196" role="img" aria-label="Illustration: a camera frame with detected zones and a queue count"><rect x="46" y="30" width="208" height="136" rx="12" fill="#101216" stroke="#2a2f37" stroke-width="1.5"/><rect x="74" y="74" width="50" height="68" rx="6" fill="none" stroke="#2FD480" stroke-width="1.8"/><rect x="150" y="58" width="44" height="84" rx="6" fill="none" stroke="#2FD480" stroke-width="1.8"/><rect x="204" y="92" width="32" height="50" rx="6" fill="none" stroke="#FF6B1A" stroke-width="1.8" class="blink"/><line class="scan" x1="46" y1="38" x2="254" y2="38" stroke="#F2F0EA" stroke-opacity=".22" stroke-width="1.5"/><text x="58" y="52" font-family="Geist Mono, ui-monospace, monospace" font-size="11" fill="#9AA0AB">queue: 3</text><text x="186" y="52" font-family="Geist Mono, ui-monospace, monospace" font-size="11" fill="#9AA0AB">wait 02:10</text></svg></figure>
+  </div>
+</div>
+<section>
+  <div class="wrap">
+    <div class="rv"><div class="kicker">How it works</div><h2>From a camera frame to a fact the business can act on.</h2></div>
+    <div class="steps"><div class="step rv"><h3>Read the streams already there</h3><p>Standard RTSP streams from counters, kitchens and floors are decoded together. No new cameras are required.</p></div><div class="step rv"><h3>Infer at the edge</h3><p>Detection, zone occupancy and action-state models run on a compact GPU on site, and emit small event payloads instead of recorded footage.</p></div><div class="step rv"><h3>Witness the ledger</h3><p>A physical count from the camera is an independent check on the digital record: an order handed over that was never billed shows up as a variance.</p></div></div>
+  </div>
+</section>
+<section class="dark">
+  <div class="wrap">
+    <div class="rv"><div class="kicker">The closed space</div><h2>Events CAMSense can emit.</h2><p class="lead">The output is a short, fixed vocabulary. Shipping raw video to the cloud is not in it.</p></div>
+    <div class="states rv"><code>queue.length</code><code>station.ready</code><code>handover.seen</code><code>throughput.counted</code><code>anomaly.flagged</code><code class="no">raw video sent to cloud</code></div>
+  </div>
+</section>
+<section>
+  <div class="wrap two">
+    <div class="rv"><div class="kicker">Engineering</div><h2>Stage and roadmap, stated plainly.</h2>
+      <div class="cta-row"><a class="btn btn-dark" href="/#platform">See the shared core</a><a class="btn btn-line" href="/#family">All products</a></div>
+    </div>
+    <div class="prose rv"><h3>Stage</h3><p>Prototype stage, in field trials (TRL 4 to 6).</p><h3>GPU roadmap</h3><p>Quantized models with NVIDIA CUDA and TensorRT, multi-camera pipelines on DeepStream, and Triton Inference Server for the harder frames that need a larger vision-language model.</p><h3>Who it is for</h3><p>Physical operations that already have cameras and want numbers from them: queues, counters, kitchens and floors.</p></div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <a class="brand" href="/"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="3" y="3" width="58" height="58" rx="14" fill="none" stroke="#3A3F48" stroke-width="2.5"/><path d="M43 20H28a7 7 0 0 0 0 14h8a7 7 0 0 1 0 14H21" fill="none" stroke="#F2F0EA" stroke-width="5" stroke-linecap="round"/><circle cx="43" cy="20" r="5.5" fill="#FF6B1A"/></svg><span>SparkSol</span></a>
+      <nav aria-label="Footer">
+        <a href="/bfeb/">Brain for Every Business</a>
+        <a href="/callwise/">CallWise / Rabta</a>
+        <a href="/camsense/">CAMSense</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
       </nav>
     </div>
-  </header>
-
-  <main>
-    <div class="wrap hero">
-      <div class="crumb"><a href="/">SparkSol</a> / CAMSense</div>
-      <div class="eyebrow">DeepTech Edge Computer Vision</div>
-      <h1>CAMSense: Sub-100ms Edge Vision Telemetry for Physical Operations.</h1>
-      <p class="hero-sub">
-        CAMSense converts existing IP camera streams into structured operational events—queue wait times, station readiness, throughput verification, and anomaly alerts—running locally on edge GPUs so raw video stays private on site.
-      </p>
-      <div class="actions">
-        <a class="btn btn-primary" href="mailto:engineering@sparksolai.com?subject=CAMSense%20Technical%20Brief">Contact Engineering</a>
-        <a class="btn btn-secondary" href="/">Back to SparkSol Suite</a>
-      </div>
-
-      <div class="metrics">
-        <div>
-          <div class="metric-val">TensorRT</div>
-          <div class="metric-lbl">INT8 / FP16 quantized edge model optimization</div>
-        </div>
-        <div>
-          <div class="metric-val">DeepStream</div>
-          <div class="metric-lbl">Multi-stream RTSP decode &amp; tracking pipeline</div>
-        </div>
-        <div>
-          <div class="metric-val">Triton</div>
-          <div class="metric-lbl">Batched cloud VLM &amp; multimodal inference serving</div>
-        </div>
-        <div>
-          <div class="metric-val">Edge-First</div>
-          <div class="metric-lbl">Zero raw-video cloud egress; JSON telemetry only</div>
-        </div>
-      </div>
+    <div class="legal">
+      <span>© 2026 SPARKSOL HOSPITALITY PRIVATE LIMITED · <span class="mono">CIN U70200KA2019PTC122300</span> · Bengaluru, Karnataka, India</span>
+      <a href="mailto:nihaf@sparksolai.com">nihaf@sparksolai.com</a>
     </div>
-
-    <section>
-      <div class="wrap">
-        <div class="sec-kicker">NVIDIA GPU &amp; DeepTech Architecture</div>
-        <h2 class="sec-title">Hardware-accelerated vision integrated with closed-space business state.</h2>
-        <div class="grid-2">
-          <div class="card">
-            <div>
-              <span class="tag">Edge Inference</span>
-              <h3>CUDA &amp; TensorRT Optimization</h3>
-              <p>Object detection, zone occupancy, and action-state classifiers are quantized with TensorRT to sustain multi-camera real-time inference on compact edge GPUs under tight bandwidth constraints.</p>
-            </div>
-          </div>
-          <div class="card">
-            <div>
-              <span class="tag">Stream Orchestration</span>
-              <h3>DeepStream Multi-Camera Graph</h3>
-              <p>Ingests standard RTSP streams across retail, kitchen, and counter zones simultaneously, emitting deterministic event payloads rather than passive recorded footage.</p>
-            </div>
-          </div>
-          <div class="card">
-            <div>
-              <span class="tag">Hybrid Escalation</span>
-              <h3>Triton Inference Server</h3>
-              <p>Ambiguous edge frames escalate asynchronously to quantized vision-language models hosted on Triton Inference Server for high-precision root-cause classification.</p>
-            </div>
-          </div>
-          <div class="card">
-            <div>
-              <span class="tag">Operational Witness</span>
-              <h3>Cross-Verification with POS</h3>
-              <p>Physical vision counts act as an independent witness against digital POS and inventory events inside SparkSol's Closed-Space Operations Architecture.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap">
-      <div class="foot-legal" style="margin-top:0;">
-        <span>&copy; 2026 SPARKSOL HOSPITALITY PRIVATE LIMITED · CIN: U70200KA2019PTC122300 · Bengaluru, India</span>
-        <span><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="mailto:engineering@sparksolai.com">engineering@sparksolai.com</a></span>
-      </div>
-    </div>
-  </footer>
+  </div>
+</footer>
+<script src="/app.js" defer></script>
 </body>
 </html>
